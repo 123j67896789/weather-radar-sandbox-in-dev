@@ -1,0 +1,13 @@
+body { margin: 0; font-family: Arial, sans-serif; }
+#map { height: 100vh; width: 100%; }
+.sidebar {
+  position: absolute; top: 0; left: 0; width: 300px; height: 100%; background: white; z-index: 1000;
+  overflow-y: auto; box-shadow: 2px 0 5px rgba(0,0,0,0.5); transition: left 0.3s;
+}
+.sidebar.closed { left: -300px; }
+#closeSidebar { position: absolute; top: 10px; right: 10px; background: none; border: none; font-size: 20px; cursor: pointer; }
+.login { position: absolute; top: 10px; right: 10px; background: white; padding: 10px; border: 1px solid #ccc; z-index: 1001; }
+.alert-form { position: absolute; bottom: 10px; right: 10px; background: white; padding: 10px; border: 1px solid #ccc; z-index: 1001; }
+.alert-item { margin: 10px 0; padding: 10px; border: 1px solid #ccc; }
+.warning { background: rgba(255,0,0,0.5); }
+.watch { background: rgba(255,255,0,0.5); }

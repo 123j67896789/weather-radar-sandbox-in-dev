@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WeatherWise Radar Map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="sidebar" class="sidebar">
+    <button id="closeSidebar">×</button>
+    <h2>Weather Alerts</h2>
+    <div id="alertsList"></div>
+  </div>
+  <div id="map"></div>
+  <div id="loginForm" class="login">
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button id="loginBtn">Login</button>
+    <button id="logoutBtn" style="display:none;">Logout</button>
+  </div>
+  <div id="alertForm" class="alert-form" style="display:none;">
+    <select id="alertType">
+      <option value="warning">Warning</option>
+      <option value="watch">Watch</option>
+    </select>
+    <input type="text" id="alertTitle" placeholder="Title">
+    <textarea id="alertMessage" placeholder="Message"></textarea>
+    <button id="drawPolygon">Draw Polygon</button>
+    <button id="issueAlert">Issue Alert</button>
+  </div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
